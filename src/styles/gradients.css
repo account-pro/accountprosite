@@ -1,0 +1,65 @@
+/* Corporate Gradients */
+.gradient-navy {
+  background: linear-gradient(135deg, #0A1D3B 0%, #1B4E9B 100%);
+}
+
+.gradient-royal {
+  background: linear-gradient(135deg, #1B4E9B 0%, #2B5FAF 100%);
+}
+
+.gradient-soft {
+  background: linear-gradient(180deg, #F6F8FC 0%, #FFFFFF 100%);
+}
+
+.gradient-overlay {
+  background: linear-gradient(135deg, rgba(10, 29, 59, 0.8) 0%, rgba(27, 78, 155, 0.6) 100%);
+}
+
+/* Abstract Corporate Patterns */
+.corporate-pattern {
+  position: relative;
+  overflow: hidden;
+}
+
+.corporate-pattern::before {
+  content: '';
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: 
+    radial-gradient(circle at 20% 50%, rgba(27, 78, 155, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(10, 29, 59, 0.08) 0%, transparent 50%),
+    linear-gradient(45deg, transparent 30%, rgba(27, 78, 155, 0.05) 50%, transparent 70%);
+  animation: pattern-drift 20s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes pattern-drift {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  50% { transform: translate(-10%, -10%) rotate(5deg); }
+}
+
+/* Geometric Shapes */
+.shape-circle {
+  position: absolute;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(27, 78, 155, 0.15) 0%, rgba(10, 29, 59, 0.1) 100%);
+  filter: blur(40px);
+  pointer-events: none;
+}
+
+.shape-rectangle {
+  position: absolute;
+  background: linear-gradient(135deg, rgba(27, 78, 155, 0.1) 0%, transparent 100%);
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+
+.shape-wedge {
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  pointer-events: none;
+}
+
